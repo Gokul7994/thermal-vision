@@ -1,0 +1,6 @@
+train: C:/GOK/thermal-vision/data/FLIR/images/train
+val: C:/GOK/thermal-vision/data/FLIR/images/val
+test: C:/GOK/thermal-vision/data/FLIR/images/test
+
+nc: 1
+names: ['person']
